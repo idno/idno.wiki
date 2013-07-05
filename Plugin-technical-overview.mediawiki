@@ -25,7 +25,7 @@ Plugins are all defined as classes inside the <code>IdnoPlugins</code> namespace
 
 If the plugin '''is not installed''', only <code>plugin.ini</code> is ever read by idno.
 
-If the plugin '''is installed''', the load order is as follows:
+If the plugin '''is installed''', the plugin is loaded before any output is written to the screen, as follows:
 
 # <code>IdnoPlugins\PluginName\Main</code> is instantiated and saved to memory
 ## Any URLs associated with the plugin are registered
