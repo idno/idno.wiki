@@ -1,0 +1,31 @@
+''Please read the [[plugin technical overview]] first.''
+
+== Name, namespace and inheritance ==
+
+The main plugin class '''must''' have the name <code>Main</code>, and sit inside the <code>IdnoPlugins\PluginName</code> namespace, where <code>PluginName</code> is the name of your plugin.
+
+It must also inherit the <code>\Idno\Common\Plugin</code> class.
+
+For example, a declaration of the main plugin class for a plugin called <code>Banana</code> might look like:
+
+ <nowiki>    namespace IdnoPlugins\Banana {
+        class Main extends \Idno\Common\Plugin {
+        }
+     }</nowiki>
+
+At its very simplest, this is all the code you need for a working plugin. For example, if you just want to replace or add some [[templates]], this is fine.
+
+== Useful methods ==
+
+Idno provides a handful of useful methods that you can register in your main plugin class.
+
+=== registerPages() ===
+
+If this exists, this function will be called when the plugin is loaded. It's suggested that you define your [[pages|page URLs]] here.
+
+If you're extending any [[templates]], it's a good idea to include those declarations here too.
+
+=== registerEventHooks() ===
+
+If this exists, this function will be called when the plugin is loaded. It's suggested that you define your [[events|event hooks]] here.
+
