@@ -10,7 +10,8 @@ __TOC__
 == Development ==
 
 * [[idno technical overview]]
-* [[idno template overview]]
+* [[Pages]]
+* [[Templates]]
 * [[Webmention and decentralized comments]]
 
 === Plugins ===
