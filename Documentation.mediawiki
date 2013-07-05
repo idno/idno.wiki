@@ -1,0 +1,21 @@
+''This wiki comprises some initial documentation for idno. GitHub will not be the final home for this information, but for now it makes sense to start building it here.''
+
+__TOC__
+
+== Installation and configuration ==
+
+* [[System requirements]]
+* [[Installing idno]]
+
+== Development ==
+
+* [[idno technical overview]]
+* [[idno template overview]]
+
+=== Plugins ===
+
+* [[Plugin layout]]
+
+=== Themes ===
+
+== Roadmap and goals ==
