@@ -30,5 +30,5 @@ If the plugin '''is installed''', the plugin is loaded before any output is writ
 # <code>IdnoPlugins\PluginName\Main</code> is instantiated and saved to memory
 ## Any URLs associated with the plugin are registered
 ## Any template extensions associated with the plugin are registered
-## Any event hooks associated with the plugin are registered (eg, the plugin might register to know when <code>note</code> objects are created)
+## Any event hooks associated with the plugin are registered (eg, the plugin might register a function to be called when <code>note</code> objects are created)
 # <code>IdnoPlugins\PluginName\ContentType</code> (if it exists) is instantiated and saved to memory
