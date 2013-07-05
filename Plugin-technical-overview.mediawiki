@@ -4,6 +4,8 @@ __TOC__
 
 == Plugin layout ==
 
+The plugin's folder must sit inside <code>/IdnoPlugins</code>.
+
 Every plugin '''must''' have at least two files:
 
 * <code>Main.php</code>: the main [[plugin|plugin class]]
@@ -16,3 +18,17 @@ Plugins '''may''' also contain the following files:
 * A set of [[pages]] under the <code>Pages</code> folder
 * A set of [[templates]] under the <code>templates</code> folder
 * Any other static assets or external libraries you wish to include
+
+== Namespaces and overview ==
+
+Plugins are all defined as classes inside the <code>IdnoPlugins</code> namespace. For example, if your plugin was called <code>Banana</code>, its folder would be <code>/IdnoPlugins/Banana</code>, and all its classes would be in the <code>IdnoPlugins/Banana</code> namespace. This namespace maps exactly to the plugin's file location - so, for example, <code>IdnoPlugins/Banana/Main</code> would be found at <code>IdnoPlugins/Banana/Main.php</code>. Please do not write a banana plugin. (Or do. We're not the boss of you. Whatever appeals.)
+
+If the plugin '''is not installed''', only <code>plugin.ini</code> is ever read by idno.
+
+If the plugin '''is installed''', the load order is as follows:
+
+# <code>IdnoPlugins\PluginName\Main</code> is instantiated and saved to memory
+## Any URLs associated with the plugin are registered
+## Any template extensions associated with the plugin are registered
+## Any event hooks associated with the plugin are registered (eg, the plugin might register to know when <code>note</code> objects are created)
+# <code>IdnoPlugins\PluginName\ContentType</code> (if it exists) is instantiated and saved to memory
