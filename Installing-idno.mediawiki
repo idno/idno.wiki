@@ -21,7 +21,7 @@ Explaining how to use Git is beyond the scope of this tutorial, but there are pl
 
 If your MongoDB installation accepts connections from localhost, and you're happy for your idno MongoDB database to be called idno, you don't need to do anything else in this section.
 
-If you'd like to use an alternative [http://docs.mongodb.org/manual/reference/connection-string/|MongoDB connection string], save a file called <code>config.ini</code> in the root of your idno installation. Lay it out like this:
+If you'd like to use an alternative [http://docs.mongodb.org/manual/reference/connection-string/ MongoDB connection string], save a file called <code>config.ini</code> in the root of your idno installation. Lay it out like this:
 
 <blockquote>[Database configuration]<br>
 dbstring = "Your MongoDB connection string"<br>
