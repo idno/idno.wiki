@@ -8,7 +8,7 @@ The plugin's folder must sit inside <code>/IdnoPlugins</code>.
 
 Every plugin '''must''' have at least two files:
 
-* <code>Main.php</code>: the main [[plugin|plugin class]]
+* <code>Main.php</code>: the main [[plugin class]]
 * <code>plugin.ini</code>: a [[plugin configuration file|configuration file]] that provides information about the plugin in the admin panel
 
 Plugins '''may''' also contain the following files:
