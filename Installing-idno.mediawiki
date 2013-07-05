@@ -1,0 +1,42 @@
+__TOC__
+
+== Before you begin ==
+
+Make sure your server satisfies the idno [[system requirements]].
+
+Some of the technologies involved are a little bit new, so you may have to ask for your web host to install them specially. We want to help you pick a great host that works well with idno, so we'll be creating a list of the ones that will just work, out of the box.
+
+== Upload idno files ==
+
+Right now, there isn't a stable installation package for idno, so every installation lives on the cutting edge. For now, we assume you're okay with that.
+
+You can place the code on your host in two ways:
+
+# Download the zip from GitHub. Then upload the uncompressed files to the folder root of your web host.
+# Git clone the repository to an appropriate directory (or just straight into the folder root of your web host).
+
+Explaining how to use Git is beyond the scope of this tutorial, but there are plenty of great tutorials on the web. You'll find the idno git repository URL on [https://github.com/idno/idno|the main idno GitHub page].
+
+== Configure idno ==
+
+If your MongoDB installation accepts connections from localhost, and you're happy for your idno MongoDB database to be called idno, you don't need to do anything else in this section.
+
+If you'd like to use an alternative [http://docs.mongodb.org/manual/reference/connection-string/|MongoDB connection string], save a file called <code>config.ini</code> in the root of your idno installation. Lay it out like this:
+
+<blockquote>[Database configuration]<br>
+dbstring = "Your MongoDB connection string"<br>
+dbname = "Your preferred idno database name"</blockquote>
+
+You can also include a subset of these items, for example to just change the database name.
+
+== Load idno ==
+
+Launch idno in a web browser.
+
+For now, the first user to register will be the site administrator. Later, the installation script will take care of this for you.
+
+Register and log in.
+
+== Administer idno ==
+
+Once you've registered and logged in, click "Administration" in the menu bar. This will allow you to set some site configuration items, including the site name. You will also be able to enable some plugins from this screen. If you're using idno as a blog or a closed community, you will probably also want to turn open registration off from here.
