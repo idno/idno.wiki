@@ -11,11 +11,16 @@ __TOC__
 
 * [[idno technical overview]]
 * [[idno template overview]]
+* [[Webmention and decentralized comments]]
 
 === Plugins ===
 
-* [[Plugin layout]]
+* [[Plugin technical overview]]
+* [[Tutorial: writing a simple content plugin]]
+* [[Tutorial: writing a simple POSSE plugin]]
 
 === Themes ===
+
+* [[Writing themes]]
 
 == Roadmap and goals ==
