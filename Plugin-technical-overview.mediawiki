@@ -15,13 +15,13 @@ Plugins '''may''' also contain the following files:
 
 * <code>ContentType.php</code>: a class that describes a new type of content that your plugin will create (see [[Content Types]])
 * <code>Entity.php</code>: each object created with your [[content type]] will be an [[entity]] of this class (with the name of your choice - it's recommended that you don't actually use <code>Entity</code>)
-* A set of [[pages]] under the <code>Pages</code> folder
-* A set of [[templates]] under the <code>templates</code> folder
+* A set of [[pages]] under the plugin's <code>Pages</code> subfolder
+* A set of [[templates]] under the plugin's <code>templates</code> subfolder
 * Any other static assets or external libraries you wish to include
 
 == Namespaces and overview ==
 
-Plugins are all defined as classes inside the <code>IdnoPlugins</code> namespace. For example, if your plugin was called <code>Banana</code>, its folder would be <code>/IdnoPlugins/Banana</code>, and all its classes would be in the <code>IdnoPlugins/Banana</code> namespace. This namespace maps exactly to the plugin's file location - so, for example, <code>IdnoPlugins/Banana/Main</code> would be found at <code>/IdnoPlugins/Banana/Main.php</code>. Please do not write a banana plugin. (Or do. We're not the boss of you. Whatever appeals.)
+Plugins are all defined as classes inside the <code>IdnoPlugins</code> namespace. For example, if your plugin was called <code>Banana</code>, its folder would be <code>/IdnoPlugins/Banana</code>, and all its classes would be in the <code>IdnoPlugins/Banana</code> namespace. This namespace maps exactly to the plugin's file location - so, for example, <code>IdnoPlugins/Banana/Main</code> would be found at <code>/IdnoPlugins/Banana/Main.php</code>. Please do not write a banana plugin. (Or do. We're not the boss of you. Whatever has appeal.)
 
 If the plugin '''is not installed''', only <code>plugin.ini</code> is ever read by idno, and then only on the plugin administration page.
 
