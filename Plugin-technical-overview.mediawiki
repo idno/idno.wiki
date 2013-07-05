@@ -1,0 +1,18 @@
+It's recommended that every piece of functionality or design that you add to idno is done through a plugin, so that you can upgrade the core idno code without jeopardizing your customizations. We've tried to make this as simple as possible.
+
+__TOC__
+
+== Plugin layout ==
+
+Every plugin '''must''' have at least two files:
+
+* <code>Main.php</code>: the main [[plugin|plugin class]]
+* <code>plugin.ini</code>: a [[plugin configuration file|configuration file]] that provides information about the plugin in the admin panel
+
+Plugins '''may''' also contain the following files:
+
+* <code>ContentType.php</code>: a class that describes a new type of content that your plugin will create (see [[Content Types]])
+* <code>Entity.php</code>: each object created with your [[content type]] will be an [[entity]] of this class (with the name of your choice - it's recommended that you don't actually use <code>Entity</code>)
+* A set of [[pages]] under the <code>Pages</code> folder
+* A set of [[templates]] under the <code>templates</code> folder
+* Any other static assets or external libraries you wish to include
