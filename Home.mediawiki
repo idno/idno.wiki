@@ -1,4 +1,4 @@
-''PLEASE NOTE: THIS WIKI IS NO LONGER CURRENT AND WILL BE REMOVED. You can now find Known documentation at: http://known.readthedocs.org''
+''PLEASE NOTE: THIS WIKI IS NO LONGER CURRENT AND WILL BE REMOVED. You can now find Known documentation at: http://docs.withknown.com''
 
 __TOC__
 
