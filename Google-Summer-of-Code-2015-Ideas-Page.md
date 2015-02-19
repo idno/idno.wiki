@@ -1,8 +1,8 @@
 # Propose Ideas for Google Summer of Code 2015
 
-As a mentoring organization, Known is especially focused on open source project ideas that expand the Known ecosystem and fall into an area where we can be most valuable as project mentors. Potential GSoC students can review the below list of possible Known projects to get some ideas.
+Known is especially focused on open source project ideas that expand the Known ecosystem and fall into an area where we can be most valuable as project mentors. Potential GSoC students can review the below list of possible Known projects to get some ideas.
 
-## Suggest your own idea!
+## Suggest your own idea
 
 If you have an idea that isn’t listed below, please propose it! We are very flexible in what we'll consider for Known. We'd like you to spend the summer working on a project that inspires you and interests you.  That said, if you’re proposing a project, it does need to be a good fit for Known.  We have a number of project ideas below that are of interest to the Known community.
 
